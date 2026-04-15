@@ -15,3 +15,35 @@
 2026-04-15 17:37:08,816 | INFO | Done: PATCH /grades/7 | Status: 200 | Time: 0.00953s
 2026-04-15 17:37:08,821 | INFO | New request: DELETE /grades/7
 2026-04-15 17:37:08,828 | INFO | Done: DELETE /grades/7 | Status: 200 | Time: 0.00676s
+2026-04-15 17:44:08,441 | INFO | New request: GET /
+2026-04-15 17:44:08,441 | INFO | New request: GET /
+2026-04-15 17:44:08,442 | INFO | Done: GET / | Status: 404 | Time: 0.00138s
+2026-04-15 17:44:08,442 | INFO | Done: GET / | Status: 404 | Time: 0.00138s
+2026-04-15 17:44:11,894 | INFO | New request: GET /docs
+2026-04-15 17:44:11,894 | INFO | New request: GET /docs
+2026-04-15 17:44:11,895 | INFO | Done: GET /docs | Status: 200 | Time: 0.00083s
+2026-04-15 17:44:11,895 | INFO | Done: GET /docs | Status: 200 | Time: 0.00083s
+2026-04-15 17:44:11,973 | INFO | New request: GET /openapi.json
+2026-04-15 17:44:11,973 | INFO | New request: GET /openapi.json
+2026-04-15 17:44:11,993 | INFO | Done: GET /openapi.json | Status: 200 | Time: 0.02007s
+2026-04-15 17:44:11,993 | INFO | Done: GET /openapi.json | Status: 200 | Time: 0.02007s
+2026-04-15 17:44:17,611 | INFO | New request: GET /system/health
+2026-04-15 17:44:17,611 | INFO | New request: GET /system/health
+2026-04-15 17:44:17,616 | INFO | Done: GET /system/health | Status: 200 | Time: 0.00487s
+2026-04-15 17:44:17,616 | INFO | Done: GET /system/health | Status: 200 | Time: 0.00487s
+2026-04-15 17:44:31,173 | INFO | New request: GET /system/health
+2026-04-15 17:44:31,176 | INFO | Done: GET /system/health | Status: 200 | Time: 0.00294s
+2026-04-15 17:44:31,182 | INFO | New request: POST /token
+2026-04-15 17:44:31,193 | INFO | Done: POST /token | Status: 200 | Time: 0.01121s
+2026-04-15 17:44:31,201 | INFO | New request: POST /token
+2026-04-15 17:44:31,203 | INFO | Done: POST /token | Status: 400 | Time: 0.00247s
+2026-04-15 17:44:31,210 | INFO | New request: POST /grades/
+2026-04-15 17:44:31,212 | INFO | Done: POST /grades/ | Status: 401 | Time: 0.00278s
+2026-04-15 17:44:31,219 | INFO | New request: POST /grades/
+2026-04-15 17:44:31,245 | INFO | Done: POST /grades/ | Status: 200 | Time: 0.02517s
+2026-04-15 17:44:31,255 | INFO | New request: GET /grades/1
+2026-04-15 17:44:31,258 | INFO | Done: GET /grades/1 | Status: 200 | Time: 0.00376s
+2026-04-15 17:44:31,265 | INFO | New request: PATCH /grades/8
+2026-04-15 17:44:31,277 | INFO | Done: PATCH /grades/8 | Status: 200 | Time: 0.01229s
+2026-04-15 17:44:31,283 | INFO | New request: DELETE /grades/8
+2026-04-15 17:44:31,291 | INFO | Done: DELETE /grades/8 | Status: 200 | Time: 0.00779s

@@ -62,8 +62,8 @@ async def metrics_and_logging_middleware(request: Request, call_next):
 @app.get("/system/health", tags=["Monitoring"])
 def check_health(db: Session = Depends(database.get_db)):
     try:
-        # просто пингуем базу
-        db.execute("SELECT 1")
+        # именно так: db.execute(text("SELECT 1"))
+        db.execute(text("SELECT 1")) 
         return {"app_status": "working", "db_connection": "ok"}
     except Exception as error:
         sys_logger.error(f"DB Connection failed: {error}")

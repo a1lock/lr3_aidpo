@@ -1,0 +1,17 @@
+2026-04-15 17:37:08,542 | INFO | New request: GET /system/health
+2026-04-15 17:37:08,544 | ERROR | DB Connection failed: Textual SQL expression 'SELECT 1' should be explicitly declared as text('SELECT 1')
+2026-04-15 17:37:08,545 | INFO | Done: GET /system/health | Status: 503 | Time: 0.00268s
+2026-04-15 17:37:08,740 | INFO | New request: POST /token
+2026-04-15 17:37:08,750 | INFO | Done: POST /token | Status: 200 | Time: 0.01032s
+2026-04-15 17:37:08,755 | INFO | New request: POST /token
+2026-04-15 17:37:08,757 | INFO | Done: POST /token | Status: 400 | Time: 0.00157s
+2026-04-15 17:37:08,761 | INFO | New request: POST /grades/
+2026-04-15 17:37:08,764 | INFO | Done: POST /grades/ | Status: 401 | Time: 0.00225s
+2026-04-15 17:37:08,770 | INFO | New request: POST /grades/
+2026-04-15 17:37:08,790 | INFO | Done: POST /grades/ | Status: 200 | Time: 0.01942s
+2026-04-15 17:37:08,797 | INFO | New request: GET /grades/1
+2026-04-15 17:37:08,800 | INFO | Done: GET /grades/1 | Status: 200 | Time: 0.00350s
+2026-04-15 17:37:08,806 | INFO | New request: PATCH /grades/7
+2026-04-15 17:37:08,816 | INFO | Done: PATCH /grades/7 | Status: 200 | Time: 0.00953s
+2026-04-15 17:37:08,821 | INFO | New request: DELETE /grades/7
+2026-04-15 17:37:08,828 | INFO | Done: DELETE /grades/7 | Status: 200 | Time: 0.00676s
